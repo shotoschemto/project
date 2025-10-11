@@ -9,3 +9,5 @@ This is awesome project.
 [Author](https://github.com/shotoschemto)
 
 ## Some new section here
+
+## Conflict
